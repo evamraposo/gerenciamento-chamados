@@ -14,8 +14,11 @@ e apresentar um resumo dos atendimentos.
 - Java
 - Spring Boot
 - Maven
+- Spring Data JPA
+- Hibernate
+- PostgreSQL
 - JSON
-- Coleções Java
+- API REST
 
 ## Funcionalidades
 
