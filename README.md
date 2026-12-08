@@ -30,14 +30,23 @@ e apresentar um resumo dos atendimentos.
 - Listar chamados críticos.
 - Consultar resumo por status.
 - Cadastrar novos chamados.
+- Atualizar chamados existentes.
+- Deletar chamados.
 
 ## Estrutura da aplicação
 
-- Model: representa os dados dos chamados.
-- Controller: recebe e processa as requisições HTTP.
-- Enums: definem os valores permitidos para
-  prioridade e status.
+- Model: contém a entidade Chamado, que representa os dados armazenados no banco de dados.
 
+- Controller: recebe e processa as requisições HTTP, disponibilizando os endpoints da API.
+
+- Repository: responsável pelo acesso e manipulação dos dados no PostgreSQL, utilizando Spring Data JPA.
+
+- DTO: define os objetos utilizados para receber e retornar dados nas requisições da API.
+
+- Enums: definem os valores permitidos para prioridade e status dos chamados.
+
+- Config: contém a configuração de inicialização dos dados, incluindo o cadastro dos chamados fictícios.
+  
 ## Análise técnica
 
 ### Alterações realizadas em relação ao Trabalho 01
@@ -138,4 +147,4 @@ Para utilizar o projeto em outro ambiente, é necessário garantir que o Postgre
 
 ## Integrante
 
-Eva Raposo
+Eva Marina Gomes Raposo
