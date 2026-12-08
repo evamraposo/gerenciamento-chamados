@@ -1,8 +1,14 @@
 package br.ufba.matc76.chamados.model;
+import jakarta.persistence.*;
 
+@Entity
+@Table(name = "chamados")
 public class Chamado {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private String titulo;
     private String solicitante;
     private String setor;
@@ -12,9 +18,8 @@ public class Chamado {
     public Chamado() {
     }
 
-    public Chamado(Long id, String titulo, String solicitante,
+    public Chamado(String titulo, String solicitante,
                    String setor, Prioridade prioridade, Status status) {
-        this.id = id;
         this.titulo = titulo;
         this.solicitante = solicitante;
         this.setor = setor;
