@@ -5,7 +5,7 @@
 API REST desenvolvida em Java e Spring Boot
 para gerenciamento de chamados de suporte técnico.
 
-A aplicação permite cadastrar, consultar e filtrar
+A aplicação permite cadastrar, consultar, atualizar, deletar e filtrar
 chamados, além de identificar situações prioritárias
 e apresentar um resumo dos atendimentos.
 
